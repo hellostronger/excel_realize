@@ -110,3 +110,23 @@ OUTPUT_JSON_CACHE_DIR = os.path.join(CACHE_DIR, "output_json")
 
 ALLMINILM_MODEL_PATH = "" # deprecated
 
+
+LLM_API_URL = "https://api.siliconflow.cn/v1/chat/completions"
+LLM_API_KEY = "sk-kmrvqsmsnygnmtjroupkrbfxmnuicytuwfjisklidhoqogld"
+LLM_MODEL_TYPE = "Qwen/Qwen3-30B-A3B"
+
+"""Change this for requesting VLM"""
+VLM_API_URL = "https://api.siliconflow.cn/v1/chat/completions"
+VLM_API_KEY = "sk-kmrvqsmsnygnmtjroupkrbfxmnuicytuwfjisklidhoqogld"
+VLM_MODEL_TYPE = "Qwen/Qwen2.5-VL-32B-Instruct"
+
+"""Change this for requesting Embedding Model"""
+EMBEDDING_TYPE = "api" # api / local
+
+
+## If EMBEDDING_TYPE is api
+EMBEDDING_API_URL = "https://api.siliconflow.cn/v1/embeddings"
+EMBEDDING_API_KEY = "sk-kmrvqsmsnygnmtjroupkrbfxmnuicytuwfjisklidhoqogld"
+EMBEDDING_MODEL_TYPE = "BAAI/bge-m3"
+
+
